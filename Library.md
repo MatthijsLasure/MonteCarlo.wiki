@@ -1,0 +1,18 @@
+# Doel
+Huisvesten van verschillende constanten en functies
+
+## Constanten
+* PI
+* e = exp(1)
+* epsilon0 = 8.85: electrische veldconstante in vacuüm, in C^2N^-1m^-2
+
+## Rotation Matrix
+Het bepalen van de absolute coördinaten van de atomen van een bepaalde molecule.
+
+### Parameters
+* `TYPE (vector) :: CoM`: Centre of Mass: locatie van de molecule.
+* `TYPE (vector), dimension(:) :: RelPos`: Relatieve posities van de atomen in de molecule.
+* `TYPE (vector) :: hoek`: De hoeken waarmee geroteerd wordt.
+
+### Result
+`TYPE (vector), dimension(:) :: AbsPos`: Absolute posities van de atomen.
