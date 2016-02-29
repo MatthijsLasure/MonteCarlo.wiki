@@ -11,7 +11,7 @@ Bereken de interacties via LJ of Gaussian
 
 # Gaussian
 ## Input - Output
-* I, J, `(INTEGER)`: Molecuul-ID's
+* I, J: Molecuul-ID's, `INTEGER`
 * mol1, mol2: **Absolute coördinaten** van de 2 moleculen: zie [`RotMatrix`](https://github.com/MatthijsLasure/MonteCarlo/wiki/Library#rotation-matrix), `TYPE (vector), dimension(:)`
 * sym1, sym2: Atoomtypes van de atomen in de moleculen: `character*4, dimension(:)`
 * en: Resultaat, `double precision`
