@@ -5,6 +5,7 @@ Huisvesten van verschillende constanten en functies
 * PI
 * e = exp(1)
 * epsilon0 = 8.85: electrische veldconstante in vacuüm, in C^2N^-1m^-2
+* HARTREE2KJMOL: omzetting Hartree -> kJ/mol
 
 ## Rotation Matrix
 Het bepalen van de absolute coördinaten van de atomen van een bepaalde molecule.
