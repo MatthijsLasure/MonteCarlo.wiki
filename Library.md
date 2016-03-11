@@ -17,3 +17,14 @@ Het bepalen van de absolute coördinaten van de atomen van een bepaalde molecule
 
 ### Result
 `TYPE (vector), dimension(:) :: AbsPos`: Absolute posities van de atomen.
+
+## FindSym
+Vind een symbool. Brute force search
+
+### Parameters
+* `CHARACTER*4 :: TYPE`: welk symbool te zoeken
+* `CHARACTER*4, DIMENSION(:) :: SYM`: de tabel waarin te zoeken is
+* `INTEGER :: POS`: op welke positie het symbool gevonden is
+
+### Remarks
+Print een foutmelding naar 500 indien het symbool niet gevonden is.
