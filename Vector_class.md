@@ -36,6 +36,9 @@ Subelementen: `x`, `y`, `z` in `double precision`
 1. Bepaal afstand: bepaal afstand tussen 2 vectoren
     * Syntax: `getDist(v1, v2)`
     * Result: `double precision`
+1. Bepaal afstand kwadraat: bepaal de kwadratische afstand tussen 2 vectoren
+    * Syntax: `getDistSq(v1, v2)`
+    * Result: `double precision`
 
 ## Array conversions
 Vertalen van vector naar een 1x3 array en terug.
